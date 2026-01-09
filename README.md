@@ -87,19 +87,21 @@ try {
 
 ## Example Response
 ```json
+
 {
-  "data": {
-    "type": "api_job_result",
-    "id": "job-id-here",
-    "attributes": {
-      "status": "success",
-      "type": "content_processing",
-      "result": {
-        "content": "Processed result content here..."
-      }
+    "data": {
+        "type": "api_job_result",
+        "id": "5fa45f0e-6680-4f64-8528-3f085a87bd2f",
+        "attributes": {
+            "status": "success",
+            "type": "content_summarize",
+            "result": {
+                "summary": "Max Verstappen thinks the Las Vegas Grand Prix is more showbiz than sport, while Lewis Hamilton and Fernando Alonso are soaking up the glitz. Expect hydraulic platforms, light shows, and maybe some racing. Don't knock it 'til you try it!"
+            }
+        }
     }
-  }
 }
+
 ```
 ---
 
